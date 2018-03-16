@@ -8,6 +8,8 @@ The Beer Snob Smart Fridge is designed for consumer ease-of-use but with a full 
 
 ### Members:
 Nikka Mofid Github:nmofid
+
 Carissa Kane Github:cmkane
+
 Chris Siino Github:csiino
 
