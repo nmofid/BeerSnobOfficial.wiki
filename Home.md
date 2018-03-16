@@ -7,11 +7,11 @@ The Beer Snob Smart Fridge is an innovative smart appliance, designed to fill th
 The Beer Snob Smart Fridge is designed for consumer ease-of-use but with a full set of customizable features that are expected of a top-notch smart appliance. 
 
 ### Members:
-Nikka Mofid Github:nmofid
+Nikka Mofid, Github: nmofid
 
-Carissa Kane Github:cmkane
+Carissa Kane, Github: cmkane
 
-Chris Siino Github:csiino
+Chris Siino, Github: csiino
 
 ## Youtube Presentation:
 [https://www.youtube.com/watch?v=vXpTtDGBlZo](https://www.youtube.com/watch?v=vXpTtDGBlZo)
