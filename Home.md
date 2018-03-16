@@ -15,3 +15,6 @@ Chris Siino Github:csiino
 
 ## Youtube Presentation:
 [https://www.youtube.com/watch?v=vXpTtDGBlZo](https://www.youtube.com/watch?v=vXpTtDGBlZo)
+
+## UCI Senior Project Portal Page
+[http://srproj.eecs.uci.edu/projects/beer-snob-smart-fridge-when-iot-meets-byob](http://srproj.eecs.uci.edu/projects/beer-snob-smart-fridge-when-iot-meets-byob)
