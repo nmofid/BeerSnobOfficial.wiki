@@ -1,1 +1,2 @@
-Welcome to the BeerSnobOfficial wiki!
+## Welcome to the BeerSnobOfficial wiki!
+[[images/beersnobsquad.png]]
